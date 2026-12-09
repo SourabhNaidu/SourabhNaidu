@@ -1,17 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:14b8a6,100:0ea5e9&height=200&section=header&text=Sourabh%20Naidu&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20Backend%20Systems%20%26%20Applied%20AI&descAlignY=58&descSize=18" width="100%" alt="Sourabh Naidu Banner" />
+  <h1>Hi, I'm Sourabh Naidu 👋</h1>
+  <p><strong>Full-Stack Software Engineer • Low-Latency Backends, Cloud-Ready APIs & Applied AI</strong></p>
 
-<a href="https://github.com/SourabhNaidu">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=14B8A6&center=true&vCenter=true&width=700&lines=Building+Low-Latency+Backend+Systems+%26+APIs;Full-Stack+Apps+with+Node.js%2C+React%2C+Redis+%26+PostgreSQL;Exploring+Java+Microservices+%26+Deep+Learning+Pipelines" alt="Typing SVG" />
-</a>
+  <a href="https://github.com/SourabhNaidu">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=14B8A6&center=true&vCenter=true&width=700&lines=Building+Low-Latency+Backend+Systems+%26+APIs;Full-Stack+Apps+with+Node.js%2C+React%2C+Redis+%26+PostgreSQL;Exploring+Java+Microservices+%26+Deep+Learning+Pipelines" alt="Typing SVG" />
+  </a>
 
-<br/>
+  <br/><br/>
 
-<a href="mailto:sourabhnaidu123@gmail.com">
-  <img src="https://img.shields.io/badge/Email-sourabhnaidu123%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=14b8a6" alt="Email" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=SourabhNaidu&style=for-the-badge&color=14b8a6" alt="Profile Views" />
+  <a href="mailto:sourabhnaidu123@gmail.com">
+    <img src="https://img.shields.io/badge/Email-sourabhnaidu123%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=14b8a6" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=SourabhNaidu&style=for-the-badge&color=14b8a6" alt="Profile Views" />
 
 </div>
 
@@ -23,6 +24,14 @@
 - 🔗 Built **[LinkPilot (Url-Shortener)](https://github.com/SourabhNaidu/Url-Shortener)** — a campaign link management & attribution platform featuring Redis-cached redirects, BullMQ workers, QR studio, and Docker.
 - 🎮 Engineered **[EsportsEdge](https://github.com/SourabhNaidu/EsportsEdge)** — a Valorant-first MERN esports prediction & analytics platform with RabbitMQ scoring workers, Socket.IO real-time leaderboards, and rule-based match insights.
 - 📫 Reach me directly at **[sourabhnaidu123@gmail.com](mailto:sourabhnaidu123@gmail.com)** — open to software engineering roles and impactful collaborations.
+
+---
+
+### 🏗️ System Architecture & Engineering Highlights
+
+- **🔗 LinkPilot (`Url-Shortener`)** — Redis read-through cache, Base62 encoding, BullMQ async analytics, Token Bucket rate limiting, Google OAuth + JWT, Docker & Nginx.
+- **🎮 EsportsEdge** — 24-endpoint MERN API (Express 5 + Mongoose), RabbitMQ `match.completed` worker, Socket.IO real-time leaderboards, and Jest/Supertest suite.
+- **☕ Java & AI Projects** — Java CLI records manager + Inventory Service, Python/Deep Learning image captioning & Medisense notebooks.
 
 ---
 
@@ -69,16 +78,5 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=SourabhNaidu&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="175" alt="SourabhNaidu GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SourabhNaidu&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="SourabhNaidu Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=SourabhNaidu&theme=tokyonight&hide_border=true" alt="SourabhNaidu Streak Stats" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SourabhNaidu&theme=tokyo-night&hide_border=true" width="100%" alt="SourabhNaidu Activity Graph" />
-
+  <img src="https://streak-stats.demolab.com/?user=SourabhNaidu&theme=tokyonight&hide_border=true" alt="SourabhNaidu Streak Stats" />
 </div>
